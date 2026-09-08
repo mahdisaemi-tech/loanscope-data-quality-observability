@@ -1,0 +1,23 @@
+[project]
+name = "loanscope-data-quality-observability"
+version = "0.1.0"
+requires-python = ">=3.10,<3.15"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=9.0", "ruff>=0.7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/loanscope"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
